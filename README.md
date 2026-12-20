@@ -6,7 +6,9 @@
 
 Jak podłączyć urządzenia z Ethernetem do sieci Wi-Fi? Rozwijamy własny wariant OpenWrt dla TP-Linka Archer AX50 v1 EU. W repozytorium opisujemy konfigurację portów, działanie radia i testy na fizycznym routerze.
 
-[Kod w Nexelia Git](https://git.nexelia.pl/nexelia/NexeliaWRT) · [Testy Beta 2 w RAM](https://github.com/nexelia/NexeliaWRT/releases/tag/nexelia-ax50-beta2-ram-20261215) · [English documentation](https://github.com/nexelia/NexeliaWRT/blob/nexelia-wrt/README.en.md)
+[Intel-MIPS 7.3.7 RC5](https://git.nexelia.pl/nexelia/NexeliaWRT/src/branch/nexelia-wrt/docs/nexelia/RTM.md) przyjęliśmy jako lokalne RTM na naszym AX50. Opisujemy wyniki 425 pomiarów i ograniczenia testu. [Wcześniejsze obrazy i sumy kontrolne](https://git.nexelia.pl/nexelia/NexeliaWRT/src/branch/nexelia-wrt/docs/nexelia/DOWNLOADS.md) są dostępne publicznie.
+
+[Kod w Nexelia Git](https://git.nexelia.pl/nexelia/NexeliaWRT) · [Lantiq Beta 2 w RAM](https://github.com/nexelia/NexeliaWRT/releases/tag/nexelia-ax50-beta2-ram-20261215) · [English documentation](https://github.com/nexelia/NexeliaWRT/blob/nexelia-wrt/README.en.md)
 
 ---
 
